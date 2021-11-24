@@ -11,10 +11,8 @@ PWA Toolset to calculate the tip based on the total amount, amount of people sha
 * dark- / light- mode
 * 3 apps in 1: Tip-Calc, Calculator, Currency-Converter
 
-**Websites**
-[Tip-Calc Demo-Page](https://zheng-bote.github.io/tip-calc/)
-
-[Tip-Calc Production](https://bamboo-net.de/tip-calc/)
+**Website**
+[Tip-Calc website](https://www.hase-zheng.net/tip-calc/)
 
 
 **Screenshots**
